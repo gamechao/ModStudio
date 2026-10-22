@@ -8,6 +8,12 @@ ModStudio is a Windows MOD manager and texture atlas editor with a native MOD ed
 
 This repository distributes binaries and documentation only; source code is not published. The tool is intended for learning, research, and technical exchange.
 
+## 💬 工具 QQ 群 / QQ group
+
+工具交流 QQ 群：**949036810**。
+
+QQ group for tool discussion: **949036810**.
+
 ## 下载 / Downloads
 
 - [ModStudio v1.0.0 — 下载 / Download ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip)
