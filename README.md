@@ -4,9 +4,9 @@ ModStudio 是 Windows MOD 管理与图集编辑工具，包含原生 MOD 编辑�
 
 ModStudio is a Windows MOD manager and texture atlas editor with a native MOD editor. Use it together with [BrownDustHelper](https://github.com/gamechao/BrownDustHelper): export assets in-game with BrownDustHelper, then import, preview, edit, and export MODs with ModStudio.
 
-本仓库提供二进制程序及使用说明，不公开源代码。工具仅供学习、研究和技术交流使用。
+本仓库提供二进制程序、使用说明和独立 ComfyUI 节点。ModStudio 程序源码不公开。工具仅供学习、研究和技术交流使用。
 
-This repository distributes binaries and documentation only; source code is not published. The tool is intended for learning, research, and technical exchange.
+This repository distributes binaries, documentation, and standalone ComfyUI nodes. The ModStudio application source is private. The tool is intended for learning, research, and technical exchange.
 
 ## 💬 工具 QQ 群 / QQ group
 
@@ -85,6 +85,10 @@ Use the built-in editor to import local assets, preview animations, replace or e
 Keep the complete tool directory so the preview engine and runtime dependencies remain available. Back up assets and MODs before editing. Saving or exporting does not grant redistribution rights to the content.
 
 ## AI 重绘 / AI Redrawing
+
+找不到 BDXLoadAtlas、BDXCropAtlas 或 BDXSaveAtlas？请见 [BDX 图集节点下载与安装](custom_nodes/browndust_atlas)。
+
+For BDXLoadAtlas, BDXCropAtlas, and BDXSaveAtlas, see [BDX Atlas Nodes download and installation](custom_nodes/browndust_atlas).
 
 可连接本地 ComfyUI，或配置 RunningHub 账号与工作流。使用本地服务时，需要自行安装相应节点和模型；随附 JSON 为工作流配置样例，不包含模型或 API 密钥。
 
