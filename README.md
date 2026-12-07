@@ -16,9 +16,13 @@ QQ group for tool discussion: **949036810**.
 
 ## 下载 / Downloads
 
-- [ModStudio v1.0.0 — 下载 / Download ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip)
+- [ModStudio v1.1.0 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.1.0/ModStudio-v1.1.0-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.1.0/SHA256SUMS.txt)
+- [ModStudio v1.0.0 — 完整安装包 / Base installation ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/SHA256SUMS.txt)
 - [配套工具 / Companion tool: BrownDustHelper v1.0.1 — 下载 / Download ZIP](https://github.com/gamechao/BrownDustHelper/releases/download/v1.0.1/BrownDustHelper.zip)
-- [SHA-256 校验和 / Checksums](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/SHA256SUMS.txt)
+
+首次安装先解压 v1.0.0，再按 [v1.1.0 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.1.0) 覆盖更新。更新后可在 MOD 编辑器的「检查与交付」菜单使用「导出仅贴图 ZIP（沿用游戏骨骼）」。
+
+For a fresh install, extract v1.0.0 first, then apply the [v1.1.0 update](https://github.com/gamechao/ModStudio/releases/tag/v1.1.0). The update adds a texture-only ZIP command to the MOD Editor.
 
 ## 视频教程 / Video Tutorials
 
