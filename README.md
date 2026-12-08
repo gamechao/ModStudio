@@ -16,13 +16,13 @@ QQ group for tool discussion: **949036810**.
 
 ## 下载 / Downloads
 
-- [ModStudio v1.1.0 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.1.0/ModStudio-v1.1.0-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.1.0/SHA256SUMS.txt)
+- [ModStudio v1.1.1 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.1.1/ModStudio-v1.1.1-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.1.1/SHA256SUMS.txt)
 - [ModStudio v1.0.0 — 完整安装包 / Base installation ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/SHA256SUMS.txt)
 - [配套工具 / Companion tool: BrownDustHelper v1.0.1 — 下载 / Download ZIP](https://github.com/gamechao/BrownDustHelper/releases/download/v1.0.1/BrownDustHelper.zip)
 
-首次安装先解压 v1.0.0，再按 [v1.1.0 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.1.0) 覆盖更新。更新后可在 MOD 编辑器的「检查与交付」菜单使用「导出仅贴图 ZIP（沿用游戏骨骼）」。
+首次安装先解压 v1.0.0，再按 [v1.1.1 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.1.1) 覆盖更新；已有 v1.1.0 可直接覆盖。新版支持预览 Spine 4.1 和 4.2；首次使用 4.2，请按发布说明设置本机运行库。
 
-For a fresh install, extract v1.0.0 first, then apply the [v1.1.0 update](https://github.com/gamechao/ModStudio/releases/tag/v1.1.0). The update adds a texture-only ZIP command to the MOD Editor.
+For a fresh install, extract v1.0.0 first, then apply the [v1.1.1 update](https://github.com/gamechao/ModStudio/releases/tag/v1.1.1). You can also apply it directly over v1.1.0. The preview supports Spine 4.1 and 4.2; follow the release notes to set up the local runtime for your first 4.2 preview.
 
 ## 视频教程 / Video Tutorials
 
