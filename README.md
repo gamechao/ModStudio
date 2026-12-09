@@ -26,7 +26,8 @@ For a fresh install, extract v1.0.0 first, then apply the [v1.2.0 update](https:
 
 ## 视频教程 / Video Tutorials
 
-- [哔哩哔哩 / Bilibili：不懂画画也能改皮肤！棕色尘埃2 AI制作MOD手把手教程](https://www.bilibili.com/video/BV1GHJk6oEix/)
+- [哔哩哔哩 / Bilibili（v1.2.0 新版流程）：【棕色尘埃2】优化 AI 制作 MOD 流程（原版库新建 / 纯提示词 / 第 3 路参考图直传 / 二改全流程）](https://www.bilibili.com/video/BV19iCqzsEZT/)
+- [哔哩哔哩 / Bilibili（基础入门）：不懂画画也能改皮肤！棕色尘埃2 AI制作MOD手把手教程](https://www.bilibili.com/video/BV1GHJk6oEix/)
 - [YouTube：棕色尘埃2 AI 制作 MOD 手把手教程 / Brown Dust 2 AI MOD Creation Tutorial](https://youtu.be/onkBb0XPOyA)
 
 跟随视频学习两个工具的配合流程：游戏内导出素材，再导入 ModStudio 进行 AI 编辑和 MOD 制作。
