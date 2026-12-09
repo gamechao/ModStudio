@@ -16,13 +16,13 @@ QQ group for tool discussion: **949036810**.
 
 ## 下载 / Downloads
 
-- [ModStudio v1.1.1 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.1.1/ModStudio-v1.1.1-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.1.1/SHA256SUMS.txt)
+- [ModStudio v1.2.0 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.2.0/ModStudio-v1.2.0-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.2.0/SHA256SUMS.txt)
 - [ModStudio v1.0.0 — 完整安装包 / Base installation ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/SHA256SUMS.txt)
 - [配套工具 / Companion tool: BrownDustHelper v1.0.1 — 下载 / Download ZIP](https://github.com/gamechao/BrownDustHelper/releases/download/v1.0.1/BrownDustHelper.zip)
 
-首次安装先解压 v1.0.0，再按 [v1.1.1 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.1.1) 覆盖更新；已有 v1.1.0 可直接覆盖。新版支持预览 Spine 4.1 和 4.2；首次使用 4.2，请按发布说明设置本机运行库。
+首次安装先解压 v1.0.0，再按 [v1.2.0 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.2.0) 覆盖更新；已有 v1.1.0 / v1.1.1 可直接覆盖。v1.2.0 新增第一阶段 Qwen 2.1 批量拆组重绘队列（支持原双路对照与可选第 3 路参考图直传 ≤512px）、实时 Spine 前后对比预览、画笔保护蒙版、M3.7 动画补齐与强力去亮边、Kandinsky ImageSR 2.0 (x1) 高清修复、导出前 3× 动画巡检、以及原版素材导出与原版库一键新建 MOD；继续支持 Spine 4.1 与 4.2 双引擎预览。
 
-For a fresh install, extract v1.0.0 first, then apply the [v1.1.1 update](https://github.com/gamechao/ModStudio/releases/tag/v1.1.1). You can also apply it directly over v1.1.0. The preview supports Spine 4.1 and 4.2; follow the release notes to set up the local runtime for your first 4.2 preview.
+For a fresh install, extract v1.0.0 first, then apply the [v1.2.0 update](https://github.com/gamechao/ModStudio/releases/tag/v1.2.0). You can also apply it directly over v1.1.0 or v1.1.1. v1.2.0 introduces the Phase-1 Qwen 2.1 Batch Reskin Queue (with both 2-input local reference and optional 3rd-input direct reference ≤512px), live Spine Before/After preview, brush protection mask, M3.7 AI-free animation completion & strong defringe, Kandinsky ImageSR 2.0 (x1) enhancement, pre-export 3× animation inspector, and Original Asset Library export/create-MOD workflow alongside dual Spine 4.1 / 4.2 preview.
 
 ## 视频教程 / Video Tutorials
 
