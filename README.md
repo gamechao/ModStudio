@@ -16,13 +16,13 @@ QQ group for tool discussion: **949036810**.
 
 ## 下载 / Downloads
 
-- [ModStudio v1.2.0 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.2.0/ModStudio-v1.2.0-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.2.0/SHA256SUMS.txt)
+- [ModStudio v1.2.1 — 增量更新 / Update ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.2.1/ModStudio-v1.2.1-Update.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.2.1/SHA256SUMS.txt)
 - [ModStudio v1.0.0 — 完整安装包 / Base installation ZIP](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/ModStudio.zip) · [SHA-256](https://github.com/gamechao/ModStudio/releases/download/v1.0.0/SHA256SUMS.txt)
 - [配套工具 / Companion tool: BrownDustHelper v1.0.1 — 下载 / Download ZIP](https://github.com/gamechao/BrownDustHelper/releases/download/v1.0.1/BrownDustHelper.zip)
 
-首次安装先解压 v1.0.0，再按 [v1.2.0 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.2.0) 覆盖更新；已有 v1.1.0 / v1.1.1 可直接覆盖。v1.2.0 新增第一阶段 Qwen 2.1 批量拆组重绘队列（支持原双路对照与可选第 3 路参考图直传 ≤512px）、实时 Spine 前后对比预览、画笔保护蒙版、M3.7 动画补齐与强力去亮边、Kandinsky ImageSR 2.0 (x1) 高清修复、导出前 3× 动画巡检、以及原版素材导出与原版库一键新建 MOD；继续支持 Spine 4.1 与 4.2 双引擎预览。
+首次安装先解压 v1.0.0，再按 [v1.2.1 发布说明](https://github.com/gamechao/ModStudio/releases/tag/v1.2.1) 覆盖更新；已有 v1.1.0 / v1.1.1 / v1.2.0 可直接覆盖。v1.2.1 在 v1.2.0 全套流程基础上修复了深改浅/改肤色时的潜空间轮廓黑块与强力去亮边暗圈问题，清理全部默认提示词墨绿色偏色，并随包与仓库一并提供完整 ComfyUI 节点、独立工作流与配置说明（[COMFYUI_SETUP.md](COMFYUI_SETUP.md)）。
 
-For a fresh install, extract v1.0.0 first, then apply the [v1.2.0 update](https://github.com/gamechao/ModStudio/releases/tag/v1.2.0). You can also apply it directly over v1.1.0 or v1.1.1. v1.2.0 introduces the Phase-1 Qwen 2.1 Batch Reskin Queue (with both 2-input local reference and optional 3rd-input direct reference ≤512px), live Spine Before/After preview, brush protection mask, M3.7 AI-free animation completion & strong defringe, Kandinsky ImageSR 2.0 (x1) enhancement, pre-export 3× animation inspector, and Original Asset Library export/create-MOD workflow alongside dual Spine 4.1 / 4.2 preview.
+For a fresh install, extract v1.0.0 first, then apply the [v1.2.1 update](https://github.com/gamechao/ModStudio/releases/tag/v1.2.1). You can also apply it directly over v1.1.0, v1.1.1, or v1.2.0. v1.2.1 builds on v1.2.0 with dilated latent noise masks and bidirectional luminance-aware strong defringe (fixing dark borders on dark-to-bright/skin reskins), color-neutral default recipes, and complete ComfyUI node/workflow setup documentation ([COMFYUI_SETUP.md](COMFYUI_SETUP.md)).
 
 ## 视频教程 / Video Tutorials
 
@@ -89,15 +89,17 @@ Use the built-in editor to import local assets, preview animations, replace or e
 
 Keep the complete tool directory so the preview engine and runtime dependencies remain available. Back up assets and MODs before editing. Saving or exporting does not grant redistribution rights to the content.
 
-## AI 重绘 / AI Redrawing
+## AI 重绘与 ComfyUI 节点 / AI Redrawing & ComfyUI Nodes
 
-找不到 BDXLoadAtlas、BDXCropAtlas 或 BDXSaveAtlas？请见 [BDX 图集节点下载与安装](custom_nodes/browndust_atlas)。
+- **完整节点与模型配置清单**：请见 [COMFYUI_SETUP.md](COMFYUI_SETUP.md)（含 Qwen 2.1 内置节点、可选 ImageSR 2.0 节点安装链接与模型路径，避免缺节点报错）。
+- **独立 Qwen 2.1 角色重绘工作流**：[workflows/CharacterRedraw_Qwen_api.json](workflows/CharacterRedraw_Qwen_api.json)
+- **BDX 独立图集节点**（`BDXLoadAtlas` / `BDXCropAtlas` / `BDXSaveAtlas`）：[custom_nodes/browndust_atlas](custom_nodes/browndust_atlas)
 
-For BDXLoadAtlas, BDXCropAtlas, and BDXSaveAtlas, see [BDX Atlas Nodes download and installation](custom_nodes/browndust_atlas).
+See [COMFYUI_SETUP.md](COMFYUI_SETUP.md) for the complete list of required ComfyUI nodes and model filenames, [workflows/CharacterRedraw_Qwen_api.json](workflows/CharacterRedraw_Qwen_api.json) for the standalone Qwen 2.1 workflow, and [custom_nodes/browndust_atlas](custom_nodes/browndust_atlas) for the BDX atlas nodes.
 
-可连接本地 ComfyUI，或配置 RunningHub 账号与工作流。使用本地服务时，需要自行安装相应节点和模型；随附 JSON 为工作流配置样例，不包含模型或 API 密钥。
+使用本地 ComfyUI 服务时，请将 ComfyUI 更新至支持 Qwen Image 2.1 的最新版本并放置对应模型；随附 JSON 为工作流配置样例，不包含模型或 API 密钥。
 
-Connect to a local ComfyUI instance or configure a RunningHub account and workflow. Local generation requires the appropriate nodes and models to be installed separately. Included JSON files are workflow configuration examples; they contain no models or API keys.
+When using a local ComfyUI instance, update ComfyUI to a version supporting Qwen Image 2.1 and install the required models separately. Included JSON files are workflow templates containing no models or API keys.
 
 在编辑器的 **“服务连接”** 中填写自己的服务地址和密钥，再选择或导入重绘方案。密钥保存在本机，请勿公开上传个人连接配置或任务记录。
 
